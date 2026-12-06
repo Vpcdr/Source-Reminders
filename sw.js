@@ -1,4 +1,4 @@
-const CACHE_NAME = 'veryad-2-0-10-shell-v1';
+const CACHE_NAME = 'veryad-2-0-11-shell-v1';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
